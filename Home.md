@@ -1,0 +1,1 @@
+[[my internal link|internal-ref]] 
