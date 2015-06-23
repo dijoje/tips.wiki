@@ -5,6 +5,7 @@ sudo docker run -i -t -d -p 8080:80 --name documentserver onlyoffice/documentser
 sudo docker run -i -t -d -p 80:80 -p 443:443  --link documentserver:docu onlyoffice/communityserver
 
 Noch anpassen:
+
 sudo docker run -i -t -d -p 80:80 \
     -v /opt/onlyoffice/Logs:/var/log/onlyoffice  \
     -v /opt/onlyoffice/Data:/var/www/onlyoffice/Data  \
