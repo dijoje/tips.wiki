@@ -9,12 +9,7 @@ sudo docker run -i -t -d -p 80:80 -p 443:443 -p 5222:5222 -v /opt/onlyoffice/Log
 
 Noch anpassen:
 
-sudo docker run -i -t -d -p 80:80 \
-    -v /opt/onlyoffice/Logs:/var/log/onlyoffice  \
-    -v /opt/onlyoffice/Data:/var/www/onlyoffice/Data  \
-    -v /opt/onlyoffice/MySQL:/var/lib/mysql  onlyoffice/communityserver
-
-sudo docker run -i -t -d -p 80:80  -p 443:443  -p 5222:5222   onlyoffice/communityserver
+sudo docker exec [container] chown onlyoffice /var/www/onlyoffice/Data
 
 
 
