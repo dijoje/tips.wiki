@@ -1,4 +1,4 @@
-### Installation
+# Installation
 [Documentserver](https://registry.hub.docker.com/u/onlyoffice/documentserver/)
 
 sudo docker run -i -t -d -p 8080:80 --name documentserver onlyoffice/documentserver 
@@ -10,6 +10,21 @@ sudo docker run -i -t -d -p 80:80 -p 443:443 -p 5222:5222 -v /opt/onlyoffice/Log
 Noch anpassen:
 
 sudo docker exec [container] chown onlyoffice /var/www/onlyoffice/Data
+
+##Onlyoffice
+
+Als DNS-Adresse IP-Adresse verwenden, wenn kein netz-weiter Name bekannt
+
+Pidgin als Desktop-Chatprogramm:
+##### Einfach
+- Benutzer: Name vor Domain der e-mail Adresse
+- Domäne = DNS-Name oder IP
+- Passwort und Passwort speichern
+##### Erweitert
+- Verschlüsselung benutzen wenn verfügbar
+- Port 5222, Verbindungsserver: 192.168.1.225
+##### Proxy
+- Proxy: Kein Proxy verwenden
 
 
 
