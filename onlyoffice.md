@@ -11,28 +11,26 @@ Noch anpassen:
 
 sudo docker exec [container] chown onlyoffice /var/www/onlyoffice/Data
 
-##Onlyoffice
 
-Als DNS-Adresse IP-Adresse verwenden, wenn kein netz-weiter Name bekannt
-
-Pidgin als Desktop-Chatprogramm:
-##### Einfach
-- Benutzer: Name vor Domain der e-mail Adresse
-- Domäne = DNS-Name oder IP
-- Passwort und Passwort speichern
-##### Erweitert
-- Verschlüsselung benutzen wenn verfügbar
-- Port 5222, Verbindungsserver: 192.168.1.225
-##### Proxy
-- Proxy: Kein Proxy verwenden
-
-
-
-#### Einbinden von Onlyoffice
-
+## Konfigurieren von Onlyoffice
 
 Adressen des Dokumentendienstes
 
 Adressen des Dokumentendienstes gibt die Serveradresse mit den dazu installierten Dokumentendienstes. Ändern Sie bitte in den folgenden Zeilen '<editors-dns-name>'die Serveradresse, den Rest lassen Sie ohne Veränderungen.
 die Adresse des Dokumentenbearbeitungsservices. Ebenfalls die drei nachfolgenden Adressen für die weiteren Dienste ändern.
 Beispiel: http://<IP:8080>/OfficeWeb/apps/api/documents/api.js
+
+Als DNS-Adresse IP-Adresse verwenden, wenn kein netz-weiter Name bekannt
+
+## Pidgin als Desktop-Chatprogramm:
+##### Einfach
+- Benutzer: Name vor Domain der e-mail Adresse
+- Domäne = DNS-Name oder IP
+- Passwort und Passwort speichern
+
+##### Erweitert
+- Verschlüsselung benutzen wenn verfügbar
+- Port 5222, Verbindungsserver: 192.168.1.225
+
+##### Proxy
+- Proxy: Kein Proxy verwenden
