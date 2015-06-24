@@ -22,7 +22,8 @@ Beispiel: http://<IP:8080>/OfficeWeb/apps/api/documents/api.js
 
 Als DNS-Adresse IP-Adresse verwenden, wenn kein netz-weiter Name bekannt
 
-## Pidgin als Desktop-Chatprogramm:
+## Chat
+### Pidgin als Desktop-Chatprogramm:
 ##### Einfach
 - Benutzer: Name vor Domain der e-mail Adresse
 - Domäne = DNS-Name oder IP
@@ -34,3 +35,6 @@ Als DNS-Adresse IP-Adresse verwenden, wenn kein netz-weiter Name bekannt
 
 ##### Proxy
 - Proxy: Kein Proxy verwenden
+
+### Smartphone
+iphone: Monal --> SSL deaktivieren
