@@ -30,7 +30,7 @@ Als DNS-Adresse IP-Adresse verwenden, wenn kein netz-weiter Name bekannt
 
 ##### Erweitert
 - Verschlüsselung benutzen wenn verfügbar
-- Port 5222, Verbindungsserver: 192.168.1.225
+- Port 5222, Verbindungsserver: 192.168.1.xxx
 
 ##### Proxy
 - Proxy: Kein Proxy verwenden
