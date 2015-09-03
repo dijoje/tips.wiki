@@ -38,3 +38,11 @@ Als DNS-Adresse IP-Adresse verwenden, wenn kein netz-weiter Name bekannt
 
 ### Smartphone
 iphone: Monal --> SSL deaktivieren
+
+### Neustart
+sudo docker restart [docker_id i.e.] angry_jang
+
+### Backup
+rsync -av /opt/onlyoffice /backup
+
+
