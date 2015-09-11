@@ -5,7 +5,8 @@ sudo docker run -i -t -d -p 8080:80 --name documentserver onlyoffice/documentser
 
 sudo docker run -i -t -d -p 80:80 -p 443:443  --link documentserver:docu onlyoffice/communityserver
 
-sudo docker run -i -t -d -p 80:80 -p 443:443 -p 5222:5222 -v /opt/onlyoffice/Logs:/var/log/onlyoffice -v /opt/onlyoffice/Data:/var/www/onlyoffice/Data -v /opt/onlyoffice/MySQL:/var/lib/mysql --link documentserver:docu onlyoffice/communityserver
+sudo docker run -i -t --name cserver -h communityserver -d -p 80:80 -p 443:443 -p 5222:5222 -v /opt/onlyoffice/Logs:/var/log/onlyoffice -v /opt/onlyoffice/Data:/var/www/onlyoffice/Data -v /opt/onlyoffice/MySQL:/var/lib/mysql --link documentserver:docu onlyoffice/communityserver
+
 
 Noch anpassen:
 
@@ -45,4 +46,13 @@ sudo docker restart [docker_id i.e.] angry_jang
 ### Backup
 rsync -av /opt/onlyoffice /backup
 
+### backup database
+docker exec $CONTAINER_NAME mysqldump -h localhost onlyoffice > $DATE.sql
+tar -czf $DATE.tar.gz $DATE.sql
+rm $DATE.sql
+
+### restore database
+docker exec -i $CONTAINER_NAME mysql onlyoffice < $SQL_FILE
+
+# [Migration](https://gist.github.com/n-at/121083995ebc33e56086)
 
