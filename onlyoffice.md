@@ -3,13 +3,14 @@
 
 sudo docker run -i -t -d -p 8080:80 --name documentserver onlyoffice/documentserver 
 
-sudo docker run -i -t -d -p 80:80 -p 443:443  --link documentserver:docu onlyoffice/communityserver
+_(sudo docker run -i -t -d -p 80:80 -p 443:443  --link documentserver:docu onlyoffice/communityserver)_
 
 sudo docker run -i -t --name cserver -h communityserver -d -p 80:80 -p 443:443 -p 5222:5222 -v /opt/onlyoffice/Logs:/var/log/onlyoffice -v /opt/onlyoffice/Data:/var/www/onlyoffice/Data -v /opt/onlyoffice/MySQL:/var/lib/mysql --link documentserver:docu onlyoffice/communityserver
 
 
 Noch anpassen:
 
+chown -R usbmux:root /opt/onlyoffice/Data/
 sudo docker exec [container] chown onlyoffice /var/www/onlyoffice/Data
 
 
