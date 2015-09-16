@@ -10,8 +10,14 @@ sudo docker run -i -t --name cserver -h communityserver -d -p 80:80 -p 443:443 -
 
 Noch anpassen:
 
-chown -R usbmux:root /opt/onlyoffice/Data/
-sudo docker exec [container] chown onlyoffice /var/www/onlyoffice/Data
+`chown -R usbmux:root /opt/onlyoffice/Data/`
+
+`chown -R messagebus:root /opt/onlyoffice/MySQL/`
+
+`chown -R root:root /opt/onlyoffice/Logs`
+
+
+_sudo docker exec [container] chown onlyoffice /var/www/onlyoffice/Data_
 
 
 ## Konfigurieren von Onlyoffice
