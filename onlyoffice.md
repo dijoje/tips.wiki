@@ -52,6 +52,9 @@ docker exec $CONTAINER_NAME mysqldump -h localhost onlyoffice > $DATE.sql
 tar -czf $DATE.tar.gz $DATE.sql
 rm $DATE.sql
 
+### Alle Tabellen in Datenbank onlyoffice löschen
+`mysql -Nse 'show tables' onlyoffice | while read table; do mysql -e "truncate table $table" onlyoffice; done`
+
 ### restore database
 docker exec -i $CONTAINER_NAME mysql onlyoffice < $SQL_FILE
 
