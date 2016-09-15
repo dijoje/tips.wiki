@@ -1,4 +1,7 @@
 # Installation
+
+Alternativ: [Local server Linux](http://helpcenter.onlyoffice.com/server/linux/document/linux-installation.aspx) 
+
 [Documentserver](https://registry.hub.docker.com/u/onlyoffice/documentserver/)
 
 sudo docker run -i -t -d -p 8080:80 --name documentserver onlyoffice/documentserver 
@@ -65,4 +68,8 @@ rm $DATE.sql
 docker exec -i $CONTAINER_NAME mysql onlyoffice < $SQL_FILE
 
 # [Migration](https://gist.github.com/n-at/121083995ebc33e56086)
+
+# [Upgrade Version](https://helpcenter.onlyoffice.com/de/server/docker/community/upgrade-docker.aspx)
+
+und [auf github](https://github.com/ONLYOFFICE/Docker-CommunityServer#upgrading-onlyoffice-community-server)
 
